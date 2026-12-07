@@ -22,8 +22,7 @@ cities_df=cities_df[cities_df["Continent"] != "Capitals"]
 
 #Creating a data frame for weathers and extracting temperature and wind values from main cleaned_df.
 weather_df=pd.DataFrame({"city_id":cleaned_df["City"],"temperature":cleaned_df["Temperature"],"wind_speed":cleaned_df["Wind"],"temperature_intensity":cleaned_df["Temperature_Intensity"],"wind_speed_level":cleaned_df["Wind_Speed_Level"]})
-import os
-os.remove("world_weather_db")
+
 
 
 with sqlite3.connect("world_weather.db") as conn:

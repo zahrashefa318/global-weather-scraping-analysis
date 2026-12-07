@@ -1,220 +1,218 @@
 City,Country,Temperature,Wind
-Abu Dhabi,United Arab Emirates,81 °F,5 mph
+Abu Dhabi,United Arab Emirates,70 °F,5 mph
 Abuja,Nigeria,,
-Accra,Ghana,86 °F,10 mph
-Adamstown,Pitcairn Islands,75 °F,11 mph
-Addis Ababa,Ethiopia,63 °F,12 mph
-Algiers,Algeria,75 °F,0 mph
-Alofi,Niue,75 °F,15 mph
-Amman,Jordan,63 °F,7 mph
-Amsterdam,Netherlands,36 °F,13 mph
-Andorra La Vella,Andorra,52 °F,9 mph
-Ankara,Turkey,37 °F,5 mph
-Antananarivo,Madagascar,68 °F,9 mph
-Apia,Samoa,84 °F,16 mph
-Ashgabat,Turkmenistan,57 °F,5 mph
-Asmara,Eritrea,84 °F,5 mph
-Astana,Kazakhstan,37 °F,13 mph
-Asuncion,Paraguay,70 °F,16 mph
-Athens,Greece,65 °F,"?
-Not available"
+Accra,Ghana,82 °F,6 mph
+Adamstown,Pitcairn Islands,77 °F,11 mph
+Addis Ababa,Ethiopia,54 °F,3 mph
+Algiers,Algeria,59 °F,7 mph
+Alofi,Niue,82 °F,21 mph
+Amman,Jordan,48 °F,8 mph
+Amsterdam,Netherlands,43 °F,1 mph
+Andorra La Vella,Andorra,50 °F,6 mph
+Ankara,Turkey,32 °F,3 mph
+Antananarivo,Madagascar,64 °F,5 mph
+Apia,Samoa,86 °F,45 mph
+Ashgabat,Turkmenistan,45 °F,5 mph
+Asmara,Eritrea,82 °F,0 mph
+Astana,Kazakhstan,-9 °F,1 mph
+Asuncion,Paraguay,73 °F,8 mph
+Athens,Greece,47 °F,13 mph
 Baghdad,Iraq,,
-Baku,Azerbaijan,59 °F,18 mph
-Bamako,Mali,97 °F,7 mph
-Bandar Seri Begawan,Brunei,77 °F,1 mph
-Bangkok,Thailand,84 °F,0 mph
-Bangui,Central African Republic,81 °F,15 mph
-Banjul,Gambia,91 °F,7 mph
-Basseterre,Saint Kitts and Nevis,88 °F,10 mph
-Beijing,China,21 °F,3 mph
-Beirut,Lebanon,66 °F,9 mph
-Belgrade,Serbia,36 °F,2 mph
-Belmopan,Belize,79 °F,7 mph
-Berlin,Germany,36 °F,6 mph
-Bern,Switzerland,37 °F,7 mph
-Bishkek,Kyrgyzstan,46 °F,2 mph
-Bissau,Guinea-Bissau,90 °F,7 mph
-Bogota,Colombia,70 °F,3 mph
-Brades,Montserrat,88 °F,10 mph
-Brasilia,Brazil,81 °F,1 mph
-Bratislava,Slovakia,32 °F,0 mph
-Brazzaville,Congo,79 °F,6 mph
-Bridgetown,Barbados,88 °F,18 mph
-Brussels,Belgium,34 °F,6 mph
-Bucharest,Romania,36 °F,6 mph
-Budapest,Hungary,36 °F,13 mph
-Buenos Aires,Argentina,84 °F,7 mph
-Cairo,Egypt,70 °F,10 mph
-Canberra,Australia,52 °F,6 mph
-Caracas,Venezuela,90 °F,6 mph
-Castries,Saint Lucia,88 °F,14 mph
-Chișinău,Moldova,37 °F,13 mph
+Baku,Azerbaijan,43 °F,21 mph
+Bamako,Mali,66 °F,1 mph
+Bandar Seri Begawan,Brunei,82 °F,5 mph
+Bangkok,Thailand,82 °F,0 mph
+Bangui,Central African Republic,77 °F,2 mph
+Banjul,Gambia,70 °F,5 mph
+Basseterre,Saint Kitts and Nevis,81 °F,10 mph
+Beijing,China,37 °F,3 mph
+Beirut,Lebanon,57 °F,4 mph
+Belgrade,Serbia,30 °F,7 mph
+Belmopan,Belize,78 °F,4 mph
+Berlin,Germany,27 °F,6 mph
+Bern,Switzerland,32 °F,3 mph
+Bishkek,Kyrgyzstan,26 °F,0 mph
+Bissau,Guinea-Bissau,68 °F,1 mph
+Bogota,Colombia,59 °F,5 mph
+Brades,Montserrat,81 °F,13 mph
+Brasilia,Brazil,75 °F,9 mph
+Bratislava,Slovakia,27 °F,1 mph
+Brazzaville,Congo,76 °F,9 mph
+Bridgetown,Barbados,81 °F,22 mph
+Brussels,Belgium,39 °F,6 mph
+Bucharest,Romania,32 °F,2 mph
+Budapest,Hungary,28 °F,8 mph
+Buenos Aires,Argentina,81 °F,3 mph
+Cairo,Egypt,59 °F,9 mph
+Canberra,Australia,86 °F,9 mph
+Caracas,Venezuela,81 °F,3 mph
+Castries,Saint Lucia,81 °F,9 mph
+Chișinău,Moldova,25 °F,12 mph
 Ciudad de la Paz,Equatorial Guinea,,
-Cockburn Town,Turks and Caicos Islands,86 °F,5 mph
-Conakry,Guinea,86 °F,7 mph
-Copenhagen,Denmark,32 °F,10 mph
-Dakar,Senegal,86 °F,7 mph
-Damascus,Syria,63 °F,18 mph
-Dhaka,Bangladesh,78 °F,0 mph
-Dili,Timor-Leste,80 °F,2 mph
-Djibouti,Djibouti,82 °F,10 mph
-Dodoma,Tanzania,81 °F,14 mph
-Doha,Qatar,81 °F,6 mph
-Douglas,Isle of Man,50 °F,23 mph
-Dublin,Ireland,45 °F,3 mph
-Dushanbe,Tajikistan,54 °F,0 mph
-Freetown,Sierra Leone,86 °F,12 mph
-Funafuti,Tuvalu,82 °F,3 mph
-Gaborone,Botswana,94 °F,36 mph
-George Town (Cayman Islands),Cayman Islands,84 °F,8 mph
-Georgetown (Guyana),Guyana,93 °F,18 mph
-Gibraltar,Gibraltar,66 °F,15 mph
-Gitega,Burundi,72 °F,0 mph
-Gizo,Solomon Islands,75 °F,0 mph
-Guatemala City,Guatemala,77 °F,5 mph
-Hamilton,Bermuda,79 °F,5 mph
-Hanoi,Vietnam,66 °F,10 mph
-Harare,Zimbabwe,66 °F,13 mph
-Havana,Cuba,77 °F,10 mph
-Helsinki,Finland,34 °F,14 mph
-Honiara,Solomon Islands,75 °F,13 mph
-Islamabad,Pakistan,68 °F,9 mph
-Jakarta,Indonesia,79 °F,4 mph
-Jamestown,Saint Helena,77 °F,16 mph
-Jerusalem,Israel,59 °F,4 mph
-Juba,South Sudan,82 °F,6 mph
-Kabul,Afghanistan,61 °F,0 mph
-Kampala,Uganda,75 °F,0 mph
-Kathmandu,Nepal,52 °F,3 mph
-Khartoum,Sudan,84 °F,7 mph
-Kigali,Rwanda,68 °F,5 mph
-King Edward Point,South Georgia/Sandwich Is.,36 °F,11 mph
-Kingston,Jamaica,88 °F,25 mph
-Kingstown,Saint Vincent and Grenadines,88 °F,22 mph
-Kinshasa,Congo Dem. Rep.,79 °F,6 mph
-Kuala Lumpur,Malaysia,77 °F,3 mph
-Kuwait City,Kuwait,78 °F,13 mph
-Kyiv,Ukraine,34 °F,4 mph
-Libreville,Gabon,84 °F,6 mph
-Lilongwe,Malawi,82 °F,12 mph
-Lima,Peru,79 °F,29 mph
-Lisbon,Portugal,61 °F,7 mph
-Ljubljana,Slovenia,32 °F,2 mph
-Lomé,Togo,86 °F,7 mph
-London,United Kingdom,43 °F,12 mph
-Luanda,Angola,77 °F,13 mph
-Lusaka,Zambia,99 °F,8 mph
-Luxembourg,Luxembourg,30 °F,8 mph
-Madrid,Spain,46 °F,12 mph
-Majuro,Marshall Islands,83 °F,10 mph
-Male,Maldives,86 °F,8 mph
-Managua,Nicaragua,91 °F,7 mph
-Manama,Bahrain,79 °F,3 mph
-Manila,Philippines,80 °F,2 mph
-Maputo,Mozambique,86 °F,15 mph
-Maseru,Lesotho,81 °F,10 mph
-Mbabane,Eswatini,86 °F,0 mph
-Mexico City,Mexico,66 °F,2 mph
-Minsk,Belarus,30 °F,6 mph
-Mogadishu,Somalia,90 °F,2 mph
-Monaco,Monaco,59 °F,10 mph
-Monrovia,Liberia,86 °F,5 mph
-Montevideo,Uruguay,79 °F,16 mph
-Moroni,Comoros,82 °F,5 mph
-Moscow,Russia,31 °F,7 mph
-Muscat,Oman,80 °F,4 mph
-N'Djamena,Chad,95 °F,6 mph
-Nairobi,Kenya,68 °F,10 mph
-Nassau,Bahamas,81 °F,10 mph
-Naypyidaw,Myanmar,73 °F,0 mph
-New Delhi,India,62 °F,0 mph
-Ngerulmud,Palau,84 °F,13 mph
-Niamey,Niger,93 °F,9 mph
-Nicosia,Cyprus,66 °F,8 mph
-North Nicosia,Cyprus,66 °F,8 mph
-Nouakchott,Mauritania,102 °F,5 mph
-Nuku'alofa,Tonga,75 °F,15 mph
-Nuuk,Greenland,18 °F,6 mph
-Oranjestad,Aruba,90 °F,22 mph
-Oslo,Norway,23 °F,6 mph
-Ottawa,Canada,34 °F,13 mph
-Ouagadougou,Burkina Faso,95 °F,7 mph
-Palikir,Micronesia,82 °F,7 mph
-Panama,Panama,91 °F,7 mph
-Paramaribo,Suriname,90 °F,18 mph
-Paris,France,41 °F,12 mph
-Phnom Penh,Cambodia,77 °F,13 mph
-Podgorica,Montenegro,41 °F,5 mph
-Port Louis,Mauritius,73 °F,22 mph
-Port Moresby,Papua New Guinea,80 °F,"?
+Cockburn Town,Turks and Caicos Islands,81 °F,8 mph
+Conakry,Guinea,81 °F,2 mph
+Copenhagen,Denmark,32 °F,7 mph
+Dakar,Senegal,75 °F,14 mph
+Damascus,Syria,45 °F,3 mph
+Dhaka,Bangladesh,66 °F,0 mph
+Dili,Timor-Leste,85 °F,4 mph
+Djibouti,Djibouti,82 °F,12 mph
+Dodoma,Tanzania,76 °F,11 mph
+Doha,Qatar,70 °F,0 mph
+Douglas,Isle of Man,48 °F,14 mph
+Dublin,Ireland,37 °F,7 mph
+Dushanbe,Tajikistan,39 °F,3 mph
+Freetown,Sierra Leone,73 °F,6 mph
+Funafuti,Tuvalu,90 °F,8 mph
+Gaborone,Botswana,68 °F,9 mph
+George Town (Cayman Islands),Cayman Islands,82 °F,8 mph
+Georgetown (Guyana),Guyana,83 °F,9 mph
+Gibraltar,Gibraltar,61 °F,9 mph
+Gitega,Burundi,66 °F,2 mph
+Gizo,Solomon Islands,92 °F,16 mph
+Guatemala City,Guatemala,70 °F,14 mph
+Hamilton,Bermuda,72 °F,7 mph
+Hanoi,Vietnam,75 °F,7 mph
+Harare,Zimbabwe,67 °F,7 mph
+Havana,Cuba,79 °F,8 mph
+Helsinki,Finland,41 °F,13 mph
+Honiara,Solomon Islands,93 °F,9 mph
+Islamabad,Pakistan,52 °F,0 mph
+Jakarta,Indonesia,83 °F,7 mph
+Jamestown,Saint Helena,99 °F,4 mph
+Jerusalem,Israel,48 °F,"?
 Not available"
-Port of Spain,Trinidad and Tobago,90 °F,12 mph
-Port Vila,Vanuatu,77 °F,3 mph
-Port-au-Prince,Haiti,93 °F,10 mph
-Porto Novo,Benin,86 °F,10 mph
-Prague,Czechia,32 °F,3 mph
-Praia,Cabo Verde,91 °F,25 mph
-Pretoria,South Africa,75 °F,10 mph
-Pristina,Kosovo,42 °F,7 mph
-Pyongyang,North Korea,27 °F,2 mph
-Quito,Ecuador,66 °F,9 mph
-Rabat,Morocco,66 °F,0 mph
-Rarotonga,Cook Islands,73 °F,10 mph
-Reykjavik,Iceland,37 °F,8 mph
-Riga,Latvia,37 °F,12 mph
-Riyadh,Saudi Arabia,72 °F,6 mph
-Road Town,British Virgin Islands,88 °F,8 mph
-Rome,Italy,61 °F,5 mph
-Roseau,Dominica,90 °F,8 mph
-Saint George's,Grenada,88 °F,17 mph
-Saint John's,Antigua and Barbuda,88 °F,10 mph
-Saint-Denis,Réunion (French),77 °F,10 mph
-San Jose,Costa Rica,84 °F,6 mph
-San Juan,Puerto Rico,87 °F,10 mph
-San Marino,San Marino,48 °F,2 mph
-San Salvador,El Salvador,84 °F,6 mph
-Sana,Yemen,,
-Santiago,Chile,81 °F,12 mph
-Santo Domingo,Dominican Republic,88 °F,9 mph
-São Tomé,Sao Tome and Principe,88 °F,7 mph
-Sarajevo,Bosnia-Herzegovina,32 °F,1 mph
-Seoul,South Korea,21 °F,2 mph
-Singapore,Singapore,81 °F,2 mph
-Skopje,North Macedonia,34 °F,5 mph
-Sofia,Bulgaria,35 °F,11 mph
-Sri Jayawardenepura Kotte,Sri Lanka,77 °F,5 mph
-Stanley,Falkland Islands,46 °F,7 mph
-Stockholm,Sweden,32 °F,9 mph
+Juba,South Sudan,83 °F,18 mph
+Kabul,Afghanistan,41 °F,0 mph
+Kampala,Uganda,72 °F,6 mph
+Kathmandu,Nepal,45 °F,0 mph
+Khartoum,Sudan,57 °F,3 mph
+Kigali,Rwanda,66 °F,2 mph
+King Edward Point,South Georgia/Sandwich Is.,30 °F,36 mph
+Kingston,Jamaica,86 °F,29 mph
+Kingstown,Saint Vincent and Grenadines,81 °F,22 mph
+Kinshasa,Congo Dem. Rep.,76 °F,9 mph
+Kuala Lumpur,Malaysia,79 °F,2 mph
+Kuwait City,Kuwait,66 °F,9 mph
+Kyiv,Ukraine,22 °F,2 mph
+Libreville,Gabon,82 °F,7 mph
+Lilongwe,Malawi,70 °F,7 mph
+Lima,Peru,81 °F,29 mph
+Lisbon,Portugal,50 °F,2 mph
+Ljubljana,Slovenia,30 °F,5 mph
+Lomé,Togo,81 °F,2 mph
+London,United Kingdom,48 °F,2 mph
+Luanda,Angola,81 °F,6 mph
+Lusaka,Zambia,81 °F,4 mph
+Luxembourg,Luxembourg,28 °F,10 mph
+Madrid,Spain,41 °F,2 mph
+Majuro,Marshall Islands,85 °F,14 mph
+Male,Maldives,82 °F,10 mph
+Managua,Nicaragua,86 °F,5 mph
+Manama,Bahrain,72 °F,2 mph
+Manila,Philippines,78 °F,2 mph
+Maputo,Mozambique,68 °F,10 mph
+Maseru,Lesotho,53 °F,0 mph
+Mbabane,Eswatini,68 °F,10 mph
+Mexico City,Mexico,64 °F,9 mph
+Minsk,Belarus,28 °F,6 mph
+Mogadishu,Somalia,85 °F,9 mph
+Monaco,Monaco,46 °F,14 mph
+Monrovia,Liberia,73 °F,6 mph
+Montevideo,Uruguay,81 °F,7 mph
+Moroni,Comoros,82 °F,6 mph
+Moscow,Russia,24 °F,2 mph
+Muscat,Oman,78 °F,9 mph
+N'Djamena,Chad,79 °F,13 mph
+Nairobi,Kenya,63 °F,7 mph
+Nassau,Bahamas,79 °F,3 mph
+Naypyidaw,Myanmar,70 °F,0 mph
+New Delhi,India,56 °F,0 mph
+Ngerulmud,Palau,85 °F,20 mph
+Niamey,Niger,75 °F,7 mph
+Nicosia,Cyprus,52 °F,0 mph
+North Nicosia,Cyprus,52 °F,0 mph
+Nouakchott,Mauritania,70 °F,2 mph
+Nuku'alofa,Tonga,84 °F,14 mph
+Nuuk,Greenland,25 °F,16 mph
+Oranjestad,Aruba,82 °F,21 mph
+Oslo,Norway,32 °F,6 mph
+Ottawa,Canada,34 °F,8 mph
+Ouagadougou,Burkina Faso,75 °F,5 mph
+Palikir,Micronesia,83 °F,5 mph
+Panama,Panama,82 °F,5 mph
+Paramaribo,Suriname,83 °F,9 mph
+Paris,France,39 °F,5 mph
+Phnom Penh,Cambodia,75 °F,0 mph
+Podgorica,Montenegro,37 °F,1 mph
+Port Louis,Mauritius,72 °F,13 mph
+Port Moresby,Papua New Guinea,88 °F,"?
+Not available"
+Port of Spain,Trinidad and Tobago,79 °F,3 mph
+Port Vila,Vanuatu,86 °F,17 mph
+Port-au-Prince,Haiti,91 °F,15 mph
+Porto Novo,Benin,81 °F,6 mph
+Prague,Czechia,25 °F,3 mph
+Praia,Cabo Verde,80 °F,34 mph
+Pretoria,South Africa,61 °F,8 mph
+Pristina,Kosovo,26 °F,4 mph
+Pyongyang,North Korea,42 °F,2 mph
+Quito,Ecuador,54 °F,3 mph
+Rabat,Morocco,45 °F,0 mph
+Rarotonga,Cook Islands,77 °F,8 mph
+Reykjavik,Iceland,45 °F,24 mph
+Riga,Latvia,36 °F,7 mph
+Riyadh,Saudi Arabia,66 °F,5 mph
+Road Town,British Virgin Islands,81 °F,9 mph
+Rome,Italy,37 °F,5 mph
+Roseau,Dominica,81 °F,10 mph
+Saint George's,Grenada,79 °F,13 mph
+Saint John's,Antigua and Barbuda,81 °F,13 mph
+Saint-Denis,Réunion (French),77 °F,8 mph
+San Jose,Costa Rica,73 °F,12 mph
+San Juan,Puerto Rico,80 °F,3 mph
+San Marino,San Marino,36 °F,5 mph
+San Salvador,El Salvador,79 °F,6 mph
+Sana,Yemen,68 °F,11 mph
+Santiago,Chile,68 °F,15 mph
+Santo Domingo,Dominican Republic,80 °F,0 mph
+São Tomé,Sao Tome and Principe,81 °F,3 mph
+Sarajevo,Bosnia-Herzegovina,27 °F,5 mph
+Seoul,South Korea,48 °F,3 mph
+Singapore,Singapore,84 °F,1 mph
+Skopje,North Macedonia,30 °F,12 mph
+Sofia,Bulgaria,24 °F,4 mph
+Sri Jayawardenepura Kotte,Sri Lanka,80 °F,4 mph
+Stanley,Falkland Islands,55 °F,18 mph
+Stockholm,Sweden,41 °F,13 mph
 Sucre,Bolivia,,
-Suva,Fiji,77 °F,13 mph
-Taipei,Taiwan,63 °F,13 mph
-Tallinn,Estonia,36 °F,13 mph
-Tarawa,Kiribati,80 °F,"?
-Not available"
-Tashkent,Uzbekistan,59 °F,2 mph
-Tbilisi,Georgia,52 °F,0 mph
-Tegucigalpa,Honduras,79 °F,3 mph
+Suva,Fiji,81 °F,22 mph
+Taipei,Taiwan,81 °F,1 mph
+Tallinn,Estonia,37 °F,10 mph
+Tarawa,Kiribati,90 °F,45 mph
+Tashkent,Uzbekistan,33 °F,2 mph
+Tbilisi,Georgia,38 °F,9 mph
+Tegucigalpa,Honduras,72 °F,5 mph
 Tehran,Iran,,
-Thimphu,Bhutan,58 °F,4 mph
-Tirana,Albania,43 °F,5 mph
-Tokyo,Japan,51 °F,22 mph
-Tripoli,Libya,?,22 mph
-Tunis,Tunisia,70 °F,6 mph
-Ulaanbaatar,Mongolia,-4 °F,1 mph
-Vaduz,Liechtenstein,37 °F,8 mph
-Valletta,Malta,61 °F,2 mph
-Vatican City,Vatican City State,61 °F,5 mph
-Victoria,Seychelles,81 °F,2 mph
-Vienna,Austria,30 °F,6 mph
-Vientiane,Laos,79 °F,9 mph
-Vilnius,Lithuania,32 °F,8 mph
-Warsaw,Poland,39 °F,15 mph
-Washington DC,USA,52 °F,14 mph
-Wellington,New Zealand,63 °F,22 mph
-Windhoek,Namibia,90 °F,9 mph
-Yamoussoukro,Cote d'Ivoire (Ivory Coast),86 °F,7 mph
-Yaoundé,Cameroon,81 °F,3 mph
-Yaren,Nauru,80 °F,"?
-Not available"
-Yerevan,Armenia,38 °F,0 mph
-Zagreb,Croatia,34 °F,2 mph
+Thimphu,Bhutan,60 °F,0 mph
+Tirana,Albania,30 °F,3 mph
+Tokyo,Japan,55 °F,6 mph
+Tripoli,Libya,?,16 mph
+Tunis,Tunisia,57 °F,2 mph
+Ulaanbaatar,Mongolia,-26 °F,1 mph
+Vaduz,Liechtenstein,32 °F,5 mph
+Valletta,Malta,55 °F,9 mph
+Vatican City,Vatican City State,37 °F,5 mph
+Victoria,Seychelles,79 °F,5 mph
+Vienna,Austria,28 °F,6 mph
+Vientiane,Laos,70 °F,2 mph
+Vilnius,Lithuania,32 °F,7 mph
+Warsaw,Poland,32 °F,6 mph
+Washington DC,USA,64 °F,7 mph
+Wellington,New Zealand,72 °F,25 mph
+Windhoek,Namibia,73 °F,16 mph
+Yamoussoukro,Cote d'Ivoire (Ivory Coast),81 °F,3 mph
+Yaoundé,Cameroon,73 °F,5 mph
+Yaren,Nauru,90 °F,45 mph
+Yerevan,Armenia,21 °F,7 mph
+Zagreb,Croatia,28 °F,5 mph

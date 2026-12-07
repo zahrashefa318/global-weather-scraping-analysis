@@ -31,14 +31,23 @@ continents=driver.find_elements(By.XPATH,"//li[@class='tad-link-list-item']//a")
 continent_urls=[]
 for c in continents:
     continent_urls.append(c.get_attribute("href"))
-
+visited_urls=[]
 for link,region in zip(continent_urls,regions):
-    retry_delay(driver,link)
+    if  link in visited_urls:
+        continue
+    if not retry_delay(driver,link):
+        continue
+    visited_urls.append(link)
     continent_country_list=[]
     rows=driver.find_elements(By.XPATH,"//tr[td[contains(@class,'tad-weather-table__city-cell')]/a]")
+    seen_cities=set()
     for r in rows:
         city=r.find_element(By.CSS_SELECTOR,'td.tad-weather-table__city-cell a').text
         country=r.find_element(By.CSS_SELECTOR,'td.tad-weather-table__country-cell').text
+        city_key=(city,country)
+        if city_key in seen_cities:
+            continue
+        seen_cities.add(city_key)
         temperature_element=r.find_elements(By.CSS_SELECTOR,'td.tad-weather-table__temperature-cell')
         if temperature_element:
             temperature = temperature_element[0].text
@@ -55,7 +64,7 @@ for link,region in zip(continent_urls,regions):
         weather_dic["Temperature"]=temperature
         weather_dic["Wind"]=wind
         continent_country_list.append(weather_dic)
-    
+    time.sleep(2)
     with open(f"{region}.csv","w",newline="",encoding="utf-8") as file:
         writer=csv.DictWriter(file, fieldnames=["City","Country","Temperature","Wind"])
         writer.writeheader()

@@ -1,80 +1,80 @@
 City,Country,Temperature,Wind
-Adamstown,Pitcairn Islands,77 °F,11 mph
-Adelaide,Australia,98 °F,2 mph
-Alice Springs,Australia,102 °F,10 mph
-Alofi,Niue,82 °F,21 mph
-Apia,Samoa,86 °F,45 mph
-Arawa,Papua New Guinea,88 °F,0 mph
-Atafu,Tokelau,82 °F,8 mph
-Auckland,New Zealand,75 °F,24 mph
-Baker Island,US Minor Outlying Islands,80 °F,0 mph
-Bantam,Cocos Islands,81 °F,7 mph
-Bowral,Australia,76 °F,40 mph
-Brisbane,Australia,85 °F,2 mph
-Buka,Papua New Guinea,88 °F,0 mph
-Cairns,Australia,90 °F,17 mph
-Canberra,Australia,86 °F,9 mph
-Chatham Islands,New Zealand,72 °F,65 mph
-Christchurch,New Zealand,81 °F,22 mph
-Colonia,Micronesia,86 °F,9 mph
-Darwin,Australia,91 °F,5 mph
-Eucla,Australia,90 °F,13 mph
-Fakaofo,Tokelau,86 °F,45 mph
-Funafuti,Tuvalu,90 °F,8 mph
-Gambier Islands,French Polynesia,77 °F,11 mph
-Gizo,Solomon Islands,92 °F,16 mph
-Hobart,Australia,70 °F,22 mph
-Honiara,Solomon Islands,93 °F,9 mph
-Howland Island,US Minor Outlying Islands,90 °F,8 mph
-Johnston Atoll,US Minor Outlying Islands,80 °F,6 mph
-Kanton Island,Kiribati,90 °F,8 mph
-Kiama,Australia,76 °F,40 mph
-Kingston,Norfolk Island,73 °F,15 mph
-Kiritimati,Kiribati,87 °F,13 mph
-Kolonia,Micronesia,83 °F,5 mph
-Koror,Palau,84 °F,8 mph
-Kwajalein,Marshall Islands,86 °F,17 mph
-Labasa,Fiji,81 °F,12 mph
-Lae,Papua New Guinea,88 °F,"?
+Adamstown,Pitcairn Islands,75 °F,20 mph
+Adelaide,Australia,65 °F,0 mph
+Alice Springs,Australia,81 °F,6 mph
+Alofi,Niue,81 °F,21 mph
+Apia,Samoa,76 °F,2 mph
+Arawa,Papua New Guinea,82 °F,9 mph
+Atafu,Tokelau,84 °F,5 mph
+Auckland,New Zealand,66 °F,3 mph
+Baker Island,US Minor Outlying Islands,82 °F,9 mph
+Bantam,Cocos Islands,81 °F,14 mph
+Bowral,Australia,77 °F,16 mph
+Brisbane,Australia,74 °F,2 mph
+Buka,Papua New Guinea,82 °F,9 mph
+Cairns,Australia,79 °F,10 mph
+Canberra,Australia,73 °F,7 mph
+Chatham Islands,New Zealand,56 °F,63 mph
+Christchurch,New Zealand,63 °F,6 mph
+Colonia,Micronesia,80 °F,8 mph
+Darwin,Australia,82 °F,2 mph
+Eucla,Australia,75 °F,6 mph
+Fakaofo,Tokelau,76 °F,2 mph
+Funafuti,Tuvalu,82 °F,9 mph
+Gambier Islands,French Polynesia,75 °F,20 mph
+Gizo,Solomon Islands,81 °F,9 mph
+Hobart,Australia,64 °F,10 mph
+Honiara,Solomon Islands,76 °F,9 mph
+Howland Island,US Minor Outlying Islands,82 °F,9 mph
+Johnston Atoll,US Minor Outlying Islands,89 °F,2 mph
+Kanton Island,Kiribati,82 °F,9 mph
+Kiama,Australia,77 °F,16 mph
+Kingston,Norfolk Island,72 °F,9 mph
+Kiritimati,Kiribati,88 °F,12 mph
+Kolonia,Micronesia,82 °F,6 mph
+Koror,Palau,82 °F,10 mph
+Kwajalein,Marshall Islands,81 °F,21 mph
+Labasa,Fiji,81 °F,9 mph
+Lae,Papua New Guinea,79 °F,0 mph
+Lautoka,Fiji,81 °F,0 mph
+Levuka,Fiji,81 °F,9 mph
+Lord Howe Island,Australia,79 °F,16 mph
+Luganville,Vanuatu,81 °F,9 mph
+Majuro,Marshall Islands,82 °F,14 mph
+Mata-Utu,Wallis and Futuna,84 °F,10 mph
+Melbourne,Australia,63 °F,13 mph
+Melekeok,Palau,84 °F,16 mph
+Midway Atoll,US Minor Outlying Islands,73 °F,3 mph
+Mount Hagen,Papua New Guinea,79 °F,0 mph
+Nadi,Fiji,81 °F,0 mph
+Neiafu,Tonga,76 °F,18 mph
+Ngerulmud,Palau,84 °F,16 mph
+Noumea,New Caledonia,81 °F,6 mph
+Nuku'alofa,Tonga,81 °F,10 mph
+Pago Pago,American Samoa,84 °F,17 mph
+Palikir,Micronesia,82 °F,6 mph
+Palmerston North,New Zealand,54 °F,13 mph
+Pangai,Tonga,81 °F,16 mph
+Papeete,French Polynesia,82 °F,5 mph
+Perth,Australia,63 °F,9 mph
+Port Moresby,Papua New Guinea,79 °F,10 mph
+Port Vila,Vanuatu,81 °F,9 mph
+Rabaul,Papua New Guinea,82 °F,9 mph
+Rarotonga,Cook Islands,81 °F,20 mph
+Rawaki,Kiribati,76 °F,2 mph
+Salelologa (Savai'i),Samoa,84 °F,5 mph
+Suva,Fiji,68 °F,0 mph
+Sydney,Australia,77 °F,16 mph
+Tabiteuea,Kiribati,81 °F,"?
 Not available"
-Lautoka,Fiji,86 °F,18 mph
-Levuka,Fiji,81 °F,12 mph
-Lord Howe Island,Australia,76 °F,16 mph
-Luganville,Vanuatu,85 °F,34 mph
-Majuro,Marshall Islands,85 °F,14 mph
-Mata-Utu,Wallis and Futuna,86 °F,14 mph
-Melbourne,Australia,84 °F,17 mph
-Melekeok,Palau,85 °F,20 mph
-Midway Atoll,US Minor Outlying Islands,79 °F,13 mph
-Mount Hagen,Papua New Guinea,89 °F,9 mph
-Nadi,Fiji,86 °F,18 mph
-Neiafu,Tonga,80 °F,18 mph
-Ngerulmud,Palau,85 °F,20 mph
-Noumea,New Caledonia,86 °F,14 mph
-Nuku'alofa,Tonga,84 °F,14 mph
-Pago Pago,American Samoa,83 °F,6 mph
-Palikir,Micronesia,83 °F,5 mph
-Palmerston North,New Zealand,70 °F,63 mph
-Pangai,Tonga,81 °F,17 mph
-Papeete,French Polynesia,86 °F,9 mph
-Perth,Australia,75 °F,8 mph
-Port Moresby,Papua New Guinea,88 °F,"?
+Taiohae,French Polynesia,93 °F,27 mph
+Tarawa,Kiribati,82 °F,29 mph
+Tauranga,New Zealand,58 °F,11 mph
+Tennant Creek,Australia,81 °F,6 mph
+Traralgon,Australia,65 °F,"?
 Not available"
-Port Vila,Vanuatu,86 °F,17 mph
-Rabaul,Papua New Guinea,88 °F,0 mph
-Rarotonga,Cook Islands,77 °F,8 mph
-Rawaki,Kiribati,86 °F,45 mph
-Salelologa (Savai'i),Samoa,82 °F,8 mph
-Suva,Fiji,81 °F,22 mph
-Sydney,Australia,82 °F,13 mph
-Tabiteuea,Kiribati,90 °F,45 mph
-Taiohae,French Polynesia,89 °F,40 mph
-Tarawa,Kiribati,90 °F,45 mph
-Tauranga,New Zealand,75 °F,31 mph
-Tennant Creek,Australia,92 °F,11 mph
-Traralgon,Australia,74 °F,4 mph
-Vaitape (Bora Bora),French Polynesia,86 °F,9 mph
-Wellington,New Zealand,72 °F,25 mph
-Weno,Micronesia,86 °F,3 mph
-Wollongong,Australia,76 °F,40 mph
-Yaren,Nauru,90 °F,45 mph
+Vaitape (Bora Bora),French Polynesia,82 °F,5 mph
+Wellington,New Zealand,64 °F,16 mph
+Weno,Micronesia,83 °F,10 mph
+Wollongong,Australia,77 °F,16 mph
+Yaren,Nauru,82 °F,14 mph

@@ -1,134 +1,135 @@
 City,Country,Temperature,Wind
-Acapulco,Mexico,82 °F,8 mph
-Adak,USA,38 °F,12 mph
-Aguascalientes,Mexico,70 °F,9 mph
-Albuquerque,USA,36 °F,3 mph
-Alert,Canada,10 °F,49 mph
-Anchorage,USA,24 °F,5 mph
-Atlanta,USA,65 °F,0 mph
-Augusta,USA,41 °F,17 mph
-Austin,USA,79 °F,13 mph
-Baker Lake,Canada,-10 °F,11 mph
-Baltimore,USA,59 °F,5 mph
-Basse-Terre (Guadeloupe),Guadeloupe,77 °F,3 mph
-Basseterre (St. Kitts),Saint Kitts and Nevis,81 °F,10 mph
-Belmopan,Belize,78 °F,4 mph
-Billings,USA,37 °F,10 mph
-Bismarck,USA,34 °F,5 mph
-Blanc-Sablon,Canada,22 °F,7 mph
-Boise,USA,44 °F,13 mph
-Boston,USA,53 °F,10 mph
-Bridgetown,Barbados,81 °F,22 mph
-Calgary,Canada,36 °F,3 mph
-Cancún,Mexico,82 °F,7 mph
-Castries,Saint Lucia,81 °F,9 mph
-Charleston,USA,60 °F,0 mph
-Cheyenne,USA,29 °F,14 mph
-Chibougamau,Canada,19 °F,5 mph
-Chicago,USA,52 °F,7 mph
-Columbia,USA,68 °F,0 mph
-Columbus,USA,55 °F,3 mph
-Concord,USA,44 °F,31 mph
-Coral Harbour,Canada,-9 °F,22 mph
-Dallas,USA,79 °F,13 mph
-Denver,USA,34 °F,17 mph
-Des Moines,USA,47 °F,6 mph
-Detroit,USA,45 °F,8 mph
-Dover,USA,61 °F,6 mph
-Edmonton,Canada,21 °F,6 mph
-Eureka,Canada,-17 °F,14 mph
-Fairbanks,USA,-2 °F,0 mph
-Fort-de-France,Martinique,79 °F,8 mph
-George Town,Cayman Islands,82 °F,8 mph
-Grise Fiord,Canada,9 °F,13 mph
-Guadalajara,Mexico,66 °F,6 mph
-Guatemala City,Guatemala,70 °F,14 mph
-Hagåtña,Guam,85 °F,36 mph
-Halifax,Canada,41 °F,7 mph
-Hamilton,Bermuda,72 °F,7 mph
-Happy Valley-Goose Bay,Canada,18 °F,3 mph
-Hartford,USA,57 °F,7 mph
-Havana,Cuba,79 °F,8 mph
-Hermosillo,Mexico,72 °F,8 mph
-Honolulu,USA,82 °F,22 mph
-Houston,USA,77 °F,15 mph
-Indianapolis,USA,57 °F,13 mph
-Inuvik,Canada,-6 °F,3 mph
-Jackson,USA,72 °F,6 mph
-Juneau,USA,38 °F,6 mph
-Kansas City,USA,55 °F,6 mph
-Kingston,Jamaica,86 °F,29 mph
-Kingstown,Saint Vincent and Grenadines,81 °F,22 mph
-Knoxville,USA,64 °F,5 mph
-Kuujjuaq,Canada,10 °F,9 mph
-Las Vegas,USA,56 °F,29 mph
-Lincoln,USA,48 °F,6 mph
-Little Rock,USA,61 °F,6 mph
-Los Angeles,USA,64 °F,6 mph
-Louisville,USA,59 °F,3 mph
-Madison,USA,43 °F,7 mph
-Managua,Nicaragua,86 °F,5 mph
-Mary's Harbour,Canada,18 °F,2 mph
-Mazatlan,Mexico,79 °F,5 mph
-Mexicali,Mexico,64 °F,0 mph
-Mexico City,Mexico,64 °F,9 mph
-Miami,USA,80 °F,10 mph
-Midland,USA,63 °F,6 mph
-Milwaukee,USA,45 °F,7 mph
-Minneapolis,USA,43 °F,16 mph
-Montgomery,USA,69 °F,0 mph
-Montpelier,USA,39 °F,9 mph
-Montréal,Canada,36 °F,9 mph
-Nashville,USA,67 °F,0 mph
-Nassau,Bahamas,79 °F,3 mph
-New Orleans,USA,69 °F,8 mph
-New York,USA,61 °F,6 mph
-Newark,USA,62 °F,18 mph
-Oklahoma City,USA,64 °F,18 mph
-Orlando,USA,77 °F,7 mph
-Ottawa,Canada,34 °F,8 mph
-Panama,Panama,82 °F,5 mph
-Pensacola,USA,71 °F,5 mph
-Philadelphia,USA,62 °F,9 mph
-Phoenix,USA,62 °F,12 mph
-Pond Inlet,Canada,-15 °F,2 mph
-Port-au-Prince,Haiti,91 °F,15 mph
-Portland,USA,49 °F,6 mph
-Providence,USA,58 °F,9 mph
-Québec,Canada,34 °F,2 mph
-Raleigh,USA,64 °F,0 mph
-Rapid City,USA,36 °F,14 mph
-Regina,Canada,28 °F,13 mph
-Resolute Bay,Canada,-2 °F,9 mph
-Richmond,USA,61 °F,3 mph
-Roseau,Dominica,81 °F,10 mph
-Sacramento,USA,52 °F,3 mph
-Saint George's,Grenada,79 °F,13 mph
-Saint John (New Brunswick),Canada,36 °F,20 mph
-Saint John's (Antigua),Antigua and Barbuda,81 °F,13 mph
-Saint Paul,USA,43 °F,5 mph
-Salem,USA,49 °F,9 mph
-Salt Lake City,USA,33 °F,0 mph
-San Diego,USA,65 °F,8 mph
-San Francisco,USA,56 °F,6 mph
-San Jose (Costa Rica),Costa Rica,73 °F,12 mph
-San Jose (US-CA),USA,58 °F,5 mph
-San Juan,Puerto Rico,80 °F,3 mph
-San Salvador,El Salvador,79 °F,6 mph
-Santo Domingo,Dominican Republic,80 °F,0 mph
-Seattle,USA,49 °F,0 mph
-Sioux Falls,USA,43 °F,5 mph
-St. John's (Newfoundland),Canada,27 °F,16 mph
-St. Louis,USA,54 °F,6 mph
-Tegucigalpa,Honduras,72 °F,5 mph
+Acapulco,Mexico,88 °F,8 mph
+Adak,USA,24 °F,10 mph
+Aguascalientes,Mexico,75 °F,23 mph
+Albuquerque,USA,34 °F,9 mph
+Alert,Canada,-4 °F,9 mph
+Anchorage,USA,31 °F,0 mph
+Atlanta,USA,52 °F,6 mph
+Augusta,USA,43 °F,8 mph
+Austin,USA,58 °F,9 mph
+Baker Lake,Canada,-1 °F,74 mph
+Baltimore,USA,57 °F,6 mph
+Basse-Terre (Guadeloupe),Guadeloupe,82 °F,9 mph
+Basseterre (St. Kitts),Saint Kitts and Nevis,84 °F,18 mph
+Belmopan,Belize,87 °F,22 mph
+Billings,USA,34 °F,21 mph
+Bismarck,USA,30 °F,14 mph
+Blanc-Sablon,Canada,22 °F,20 mph
+Boise,USA,31 °F,5 mph
+Boston,USA,51 °F,9 mph
+Bridgetown,Barbados,84 °F,22 mph
+Calgary,Canada,36 °F,13 mph
+Cancún,Mexico,84 °F,15 mph
+Castries,Saint Lucia,84 °F,14 mph
+Charleston,USA,57 °F,6 mph
+Cheyenne,USA,29 °F,15 mph
+Chibougamau,Canada,30 °F,16 mph
+Chicago,USA,42 °F,9 mph
+Columbia,USA,60 °F,0 mph
+Columbus,USA,45 °F,8 mph
+Concord,USA,45 °F,18 mph
+Coral Harbour,Canada,18 °F,18 mph
+Dallas,USA,51 °F,12 mph
+Denver,USA,36 °F,13 mph
+Des Moines,USA,41 °F,15 mph
+Detroit,USA,49 °F,12 mph
+Dover,USA,56 °F,9 mph
+Edmonton,Canada,28 °F,9 mph
+Eureka,Canada,-22 °F,9 mph
+Fairbanks,USA,14 °F,5 mph
+Fort-de-France,Martinique,84 °F,16 mph
+George Town,Cayman Islands,86 °F,13 mph
+Grise Fiord,Canada,18 °F,20 mph
+Guadalajara,Mexico,75 °F,8 mph
+Guatemala City,Guatemala,82 °F,12 mph
+Hagåtña,Guam,79 °F,18 mph
+Halifax,Canada,36 °F,3 mph
+Hamilton,Bermuda,68 °F,12 mph
+Happy Valley-Goose Bay,Canada,18 °F,9 mph
+Hartford,USA,53 °F,10 mph
+Havana,Cuba,84 °F,9 mph
+Hermosillo,Mexico,72 °F,7 mph
+Honolulu,USA,79 °F,14 mph
+Houston,USA,70 °F,10 mph
+Indianapolis,USA,40 °F,11 mph
+Inuvik,Canada,12 °F,6 mph
+Jackson,USA,64 °F,5 mph
+Juneau,USA,40 °F,15 mph
+Kansas City,USA,43 °F,0 mph
+Kingston,Jamaica,90 °F,38 mph
+Kingstown,Saint Vincent and Grenadines,84 °F,20 mph
+Knoxville,USA,55 °F,7 mph
+Kuujjuaq,Canada,9 °F,7 mph
+Las Vegas,USA,44 °F,20 mph
+Lincoln,USA,42 °F,7 mph
+Little Rock,USA,46 °F,9 mph
+Los Angeles,USA,67 °F,3 mph
+Louisville,USA,48 °F,6 mph
+Madison,USA,39 °F,14 mph
+Managua,Nicaragua,99 °F,8 mph
+Mary's Harbour,Canada,19 °F,14 mph
+Mazatlan,Mexico,84 °F,10 mph
+Mexicali,Mexico,61 °F,20 mph
+Mexico City,Mexico,73 °F,17 mph
+Miami,USA,78 °F,20 mph
+Midland,USA,47 °F,13 mph
+Milwaukee,USA,39 °F,15 mph
+Minneapolis,USA,24 °F,25 mph
+Montgomery,USA,61 °F,13 mph
+Montpelier,USA,43 °F,10 mph
+Montréal,Canada,45 °F,8 mph
+Nashville,USA,54 °F,5 mph
+Nassau,Bahamas,77 °F,14 mph
+New Orleans,USA,66 °F,15 mph
+New York,USA,55 °F,"?
+Not available"
+Newark,USA,57 °F,12 mph
+Oklahoma City,USA,42 °F,17 mph
+Orlando,USA,76 °F,15 mph
+Ottawa,Canada,43 °F,13 mph
+Panama,Panama,90 °F,9 mph
+Pensacola,USA,64 °F,23 mph
+Philadelphia,USA,55 °F,12 mph
+Phoenix,USA,57 °F,9 mph
+Pond Inlet,Canada,-20 °F,7 mph
+Port-au-Prince,Haiti,93 °F,23 mph
+Portland,USA,45 °F,8 mph
+Providence,USA,52 °F,16 mph
+Québec,Canada,34 °F,10 mph
+Raleigh,USA,59 °F,6 mph
+Rapid City,USA,33 °F,8 mph
+Regina,Canada,18 °F,8 mph
+Resolute Bay,Canada,-26 °F,8 mph
+Richmond,USA,55 °F,5 mph
+Roseau,Dominica,86 °F,5 mph
+Sacramento,USA,52 °F,0 mph
+Saint George's,Grenada,86 °F,17 mph
+Saint John (New Brunswick),Canada,36 °F,9 mph
+Saint John's (Antigua),Antigua and Barbuda,82 °F,16 mph
+Saint Paul,USA,27 °F,13 mph
+Salem,USA,43 °F,15 mph
+Salt Lake City,USA,28 °F,5 mph
+San Diego,USA,63 °F,6 mph
+San Francisco,USA,54 °F,6 mph
+San Jose (Costa Rica),Costa Rica,82 °F,16 mph
+San Jose (US-CA),USA,57 °F,8 mph
+San Juan,Puerto Rico,83 °F,17 mph
+San Salvador,El Salvador,88 °F,7 mph
+Santo Domingo,Dominican Republic,87 °F,9 mph
+Seattle,USA,46 °F,3 mph
+Sioux Falls,USA,33 °F,14 mph
+St. John's (Newfoundland),Canada,28 °F,14 mph
+St. Louis,USA,47 °F,9 mph
+Tegucigalpa,Honduras,79 °F,5 mph
 Tijuana,Mexico,64 °F,8 mph
-Topeka,USA,52 °F,6 mph
-Toronto,Canada,39 °F,8 mph
-Unalaska,USA,38 °F,3 mph
-Vancouver,Canada,46 °F,8 mph
-Veracruz,Mexico,79 °F,5 mph
-Wake Island,US Minor Outlying Islands,84 °F,21 mph
-Washington DC,USA,64 °F,7 mph
-Whitehorse,Canada,27 °F,20 mph
-Winnipeg,Canada,30 °F,5 mph
-Yellowknife,Canada,-2 °F,6 mph
+Topeka,USA,44 °F,0 mph
+Toronto,Canada,50 °F,15 mph
+Unalaska,USA,31 °F,16 mph
+Vancouver,Canada,43 °F,0 mph
+Veracruz,Mexico,88 °F,5 mph
+Wake Island,US Minor Outlying Islands,79 °F,13 mph
+Washington DC,USA,54 °F,13 mph
+Whitehorse,Canada,23 °F,14 mph
+Winnipeg,Canada,17 °F,0 mph
+Yellowknife,Canada,7 °F,18 mph

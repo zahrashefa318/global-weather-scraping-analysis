@@ -1,148 +1,150 @@
 City,Country,Temperature,Wind
-Ambato,Ecuador,81 °F,8 mph
-Antofagasta,Chile,73 °F,14 mph
-Arauca,Colombia,82 °F,0 mph
-Arequipa,Peru,61 °F,3 mph
-Artigas,Uruguay,75 °F,0 mph
-Asuncion,Paraguay,73 °F,8 mph
-Balsas,Brazil,77 °F,7 mph
-Barcelona,Venezuela,81 °F,9 mph
-Barquisimeto,Venezuela,81 °F,114 mph
-Barra do Garças,Brazil,79 °F,0 mph
-Barranquilla,Colombia,82 °F,10 mph
-Belém,Brazil,81 °F,6 mph
-Belo Horizonte,Brazil,68 °F,10 mph
-Boa Vista,Brazil,84 °F,17 mph
-Bogota,Colombia,59 °F,5 mph
-Brasilia,Brazil,75 °F,9 mph
-Bucaramanga,Colombia,72 °F,3 mph
-Buenos Aires,Argentina,81 °F,3 mph
-Cali,Colombia,70 °F,6 mph
-Callao,Peru,81 °F,29 mph
-Campinas,Brazil,66 °F,6 mph
-Canelones,Uruguay,81 °F,7 mph
-Caracas,Venezuela,81 °F,3 mph
-Carlini Base,Antarctica,29 °F,45 mph
-Cartagena,Colombia,82 °F,7 mph
-Cayenne,French Guiana,81 °F,5 mph
-Chaguanas,Trinidad and Tobago,79 °F,3 mph
-Chankillo,Peru,81 °F,7 mph
-Ciudad Bolívar,Venezuela,81 °F,9 mph
-Ciudad del Este,Paraguay,73 °F,6 mph
-Ciudad Guayana,Venezuela,80 °F,7 mph
-Cobija,Bolivia,82 °F,3 mph
-Cochabamba,Bolivia,72 °F,8 mph
-Colonia del Sacramento,Uruguay,75 °F,3 mph
-Córdoba,Argentina,71 °F,34 mph
-Criciúma,Brazil,72 °F,20 mph
-Cúcuta,Colombia,84 °F,6 mph
-Cuenca,Ecuador,61 °F,3 mph
-Curitiba,Brazil,63 °F,6 mph
-Durazno,Uruguay,81 °F,7 mph
-Easter Island,Chile,70 °F,13 mph
-Encarnación,Paraguay,81 °F,7 mph
-Esmeraldas,Ecuador,81 °F,5 mph
-Esperanza Base,Antarctica,28 °F,36 mph
-Fernando de Noronha,Brazil,81 °F,8 mph
-Florencia,Colombia,88 °F,2 mph
-Florida,Uruguay,81 °F,7 mph
-Fortaleza,Brazil,82 °F,15 mph
-Foz do Iguaçu,Brazil,73 °F,6 mph
-Fray Bentos,Uruguay,75 °F,4 mph
-Fuerte Olimpo,Paraguay,77 °F,0 mph
-Galapagos Islands,Ecuador,81 °F,5 mph
-Georgetown,Guyana,83 °F,9 mph
-Goiânia,Brazil,85 °F,4 mph
-Gualeguaychú,Argentina,75 °F,4 mph
-Guarulhos,Brazil,63 °F,9 mph
-Guayaquil,Ecuador,81 °F,8 mph
-Gustavia,Saint Barthélemy,82 °F,13 mph
-Ibarra,Ecuador,54 °F,5 mph
-Imperatriz,Brazil,82 °F,3 mph
-Inírida,Colombia,88 °F,6 mph
-Iquitos,Peru,75 °F,1 mph
-La Paz,Bolivia,51 °F,13 mph
-La Plata,Argentina,81 °F,11 mph
-Lima,Peru,81 °F,29 mph
-Linden,Guyana,79 °F,5 mph
-Loja,Ecuador,61 °F,3 mph
-Maceió,Brazil,73 °F,3 mph
-Machu Picchu Pueblo,Peru,59 °F,8 mph
-Maldonado,Uruguay,70 °F,6 mph
-Manaus,Brazil,79 °F,2 mph
-Manizales,Colombia,68 °F,12 mph
-Mar del Plata,Argentina,73 °F,7 mph
+Ambato,Ecuador,84 °F,3 mph
+Antofagasta,Chile,77 °F,18 mph
+Arauca,Colombia,99 °F,5 mph
+Arequipa,Peru,70 °F,12 mph
+Artigas,Uruguay,72 °F,12 mph
+Asuncion,Paraguay,93 °F,14 mph
+Balsas,Brazil,93 °F,3 mph
+Barcelona,Venezuela,88 °F,12 mph
+Barquisimeto,Venezuela,86 °F,"?
+Not available"
+Barra do Garças,Brazil,91 °F,2 mph
+Barranquilla,Colombia,90 °F,13 mph
+Belém,Brazil,84 °F,12 mph
+Belo Horizonte,Brazil,81 °F,6 mph
+Boa Vista,Brazil,91 °F,14 mph
+Bogota,Colombia,68 °F,9 mph
+Brasilia,Brazil,77 °F,6 mph
+Bucaramanga,Colombia,82 °F,7 mph
+Buenos Aires,Argentina,79 °F,2 mph
+Cali,Colombia,91 °F,2 mph
+Callao,Peru,85 °F,31 mph
+Campinas,Brazil,86 °F,6 mph
+Canelones,Uruguay,81 °F,8 mph
+Caracas,Venezuela,84 °F,7 mph
+Carlini Base,Antarctica,38 °F,11 mph
+Cartagena,Colombia,91 °F,15 mph
+Cayenne,French Guiana,84 °F,14 mph
+Chaguanas,Trinidad and Tobago,84 °F,14 mph
+Chankillo,Peru,86 °F,14 mph
+Ciudad Bolívar,Venezuela,88 °F,12 mph
+Ciudad del Este,Paraguay,90 °F,14 mph
+Ciudad Guayana,Venezuela,85 °F,27 mph
+Cobija,Bolivia,88 °F,10 mph
+Cochabamba,Bolivia,88 °F,14 mph
+Colonia del Sacramento,Uruguay,77 °F,3 mph
+Córdoba,Argentina,67 °F,7 mph
+Criciúma,Brazil,81 °F,20 mph
+Cúcuta,Colombia,90 °F,29 mph
+Cuenca,Ecuador,72 °F,8 mph
+Curitiba,Brazil,73 °F,13 mph
+Durazno,Uruguay,77 °F,8 mph
+Easter Island,Chile,66 °F,2 mph
+Encarnación,Paraguay,77 °F,25 mph
+Esmeraldas,Ecuador,84 °F,3 mph
+Esperanza Base,Antarctica,40 °F,31 mph
+Fernando de Noronha,Brazil,82 °F,10 mph
+Florencia,Colombia,97 °F,6 mph
+Florida,Uruguay,81 °F,8 mph
+Fortaleza,Brazil,84 °F,8 mph
+Foz do Iguaçu,Brazil,90 °F,14 mph
+Fray Bentos,Uruguay,75 °F,18 mph
+Fuerte Olimpo,Paraguay,97 °F,11 mph
+Galapagos Islands,Ecuador,84 °F,3 mph
+Georgetown,Guyana,87 °F,9 mph
+Goiânia,Brazil,90 °F,4 mph
+Gualeguaychú,Argentina,75 °F,18 mph
+Guarulhos,Brazil,82 °F,8 mph
+Guayaquil,Ecuador,84 °F,3 mph
+Gustavia,Saint Barthélemy,84 °F,14 mph
+Ibarra,Ecuador,57 °F,13 mph
+Imperatriz,Brazil,93 °F,3 mph
+Inírida,Colombia,91 °F,14 mph
+Iquitos,Peru,81 °F,3 mph
+La Paz,Bolivia,62 °F,18 mph
+La Plata,Argentina,82 °F,11 mph
+Lima,Peru,85 °F,31 mph
+Linden,Guyana,86 °F,16 mph
+Loja,Ecuador,72 °F,8 mph
+Maceió,Brazil,81 °F,13 mph
+Machu Picchu Pueblo,Peru,66 °F,20 mph
+Maldonado,Uruguay,81 °F,8 mph
+Manaus,Brazil,93 °F,8 mph
+Manizales,Colombia,86 °F,8 mph
+Mar del Plata,Argentina,72 °F,25 mph
 Maracaibo,Venezuela,90 °F,2 mph
-Maracay,Venezuela,82 °F,"?
+Maracay,Venezuela,86 °F,"?
 Not available"
-Marambio Base,Antarctica,25 °F,29 mph
-Marigot,Saint Martin,82 °F,13 mph
+Marambio Base,Antarctica,29 °F,38 mph
+Marigot,Saint Martin,84 °F,14 mph
 Maturín,Venezuela,,
-Medellin,Colombia,63 °F,1 mph
-Melo,Uruguay,68 °F,12 mph
-Mendoza,Argentina,82 °F,2 mph
-Mercedes,Uruguay,75 °F,4 mph
-Minas,Uruguay,70 °F,6 mph
-Mitú,Colombia,86 °F,0 mph
-Montería,Colombia,86 °F,7 mph
-Montevideo,Uruguay,81 °F,7 mph
-Natal,Brazil,80 °F,16 mph
-Neuquén,Argentina,65 °F,9 mph
-New Amsterdam,Guyana,83 °F,7 mph
-Nieuw Nickerie,Suriname,82 °F,18 mph
-Niterói,Brazil,68 °F,6 mph
-Paramaribo,Suriname,83 °F,9 mph
-Paysandú,Uruguay,81 °F,3 mph
-Pedro Juan Caballero,Paraguay,66 °F,31 mph
-Pereira,Colombia,68 °F,11 mph
-Petrópolis,Brazil,68 °F,5 mph
-Philipsburg,Sint Maarten,82 °F,13 mph
-Pirassununga,Brazil,68 °F,2 mph
-Popayán,Colombia,70 °F,6 mph
-Port of Spain,Trinidad and Tobago,79 °F,3 mph
-Porto Alegre,Brazil,72 °F,12 mph
-Porto Velho,Brazil,82 °F,2 mph
-Portoviejo,Ecuador,81 °F,8 mph
-Puerto Ayacucho,Venezuela,,
-Punta Arenas,Chile,54 °F,33 mph
-Puyo,Ecuador,61 °F,3 mph
-Quito,Ecuador,54 °F,3 mph
-Rawson,Argentina,74 °F,18 mph
-Recife,Brazil,82 °F,12 mph
-Riberalta,Bolivia,82 °F,0 mph
-Rio Branco,Brazil,75 °F,2 mph
-Rio de Janeiro,Brazil,68 °F,6 mph
-Rivera,Uruguay,75 °F,0 mph
-Rocha,Uruguay,70 °F,6 mph
-Rosario,Argentina,68 °F,24 mph
-Saint-Laurent-du-Maroni,French Guiana,77 °F,1 mph
-Salta,Argentina,66 °F,6 mph
-Salto,Uruguay,69 °F,16 mph
-Salvador,Brazil,79 °F,7 mph
-San Fernando,Trinidad and Tobago,79 °F,3 mph
-San Fernando de Apure,Venezuela,,
-San Ignacio de Velasco,Bolivia,77 °F,8 mph
-San José de Mayo,Uruguay,81 °F,7 mph
-Santa Cruz,Bolivia,79 °F,14 mph
-Santa Fe,Argentina,69 °F,16 mph
-Santarém,Brazil,86 °F,6 mph
-Santiago,Chile,68 °F,15 mph
-Santo Domingo,Ecuador,54 °F,3 mph
-Santos,Brazil,63 °F,5 mph
-São Félix do Xingu,Brazil,82 °F,3 mph
-São Paulo,Brazil,63 °F,5 mph
-Scarborough,Trinidad and Tobago,81 °F,10 mph
-Sincelejo,Colombia,84 °F,5 mph
-Stanley,Falkland Islands,55 °F,18 mph
-Sucre,Bolivia,,
-Tacuarembó,Uruguay,82 °F,2 mph
-Tandil,Argentina,71 °F,7 mph
-Trinidad,Uruguay,75 °F,3 mph
-Trujillo,Peru,81 °F,7 mph
-Tucumán,Argentina,72 °F,3 mph
-Valencia,Venezuela,82 °F,"?
+Medellin,Colombia,75 °F,7 mph
+Melo,Uruguay,77 °F,15 mph
+Mendoza,Argentina,77 °F,8 mph
+Mercedes,Uruguay,75 °F,18 mph
+Minas,Uruguay,81 °F,8 mph
+Mitú,Colombia,91 °F,16 mph
+Montería,Colombia,97 °F,"?
 Not available"
-Valparaíso,Chile,68 °F,15 mph
-Villavicencio,Colombia,59 °F,5 mph
-Viña del Mar,Chile,68 °F,15 mph
-Vitória,Brazil,68 °F,10 mph
+Montevideo,Uruguay,81 °F,8 mph
+Natal,Brazil,87 °F,29 mph
+Neuquén,Argentina,81 °F,13 mph
+New Amsterdam,Guyana,88 °F,7 mph
+Nieuw Nickerie,Suriname,88 °F,7 mph
+Niterói,Brazil,77 °F,9 mph
+Paramaribo,Suriname,88 °F,7 mph
+Paysandú,Uruguay,79 °F,2 mph
+Pedro Juan Caballero,Paraguay,88 °F,12 mph
+Pereira,Colombia,85 °F,11 mph
+Petrópolis,Brazil,82 °F,10 mph
+Philipsburg,Sint Maarten,84 °F,14 mph
+Pirassununga,Brazil,84 °F,6 mph
+Popayán,Colombia,91 °F,2 mph
+Port of Spain,Trinidad and Tobago,84 °F,14 mph
+Porto Alegre,Brazil,77 °F,9 mph
+Porto Velho,Brazil,81 °F,6 mph
+Portoviejo,Ecuador,84 °F,3 mph
+Puerto Ayacucho,Venezuela,,
+Punta Arenas,Chile,63 °F,17 mph
+Puyo,Ecuador,72 °F,8 mph
+Quito,Ecuador,64 °F,18 mph
+Rawson,Argentina,72 °F,31 mph
+Recife,Brazil,84 °F,7 mph
+Riberalta,Bolivia,75 °F,6 mph
+Rio Branco,Brazil,77 °F,12 mph
+Rio de Janeiro,Brazil,77 °F,9 mph
+Rivera,Uruguay,72 °F,12 mph
+Rocha,Uruguay,81 °F,8 mph
+Rosario,Argentina,73 °F,7 mph
+Saint-Laurent-du-Maroni,French Guiana,84 °F,14 mph
+Salta,Argentina,86 °F,13 mph
+Salto,Uruguay,72 °F,13 mph
+Salvador,Brazil,82 °F,14 mph
+San Fernando,Trinidad and Tobago,84 °F,14 mph
+San Fernando de Apure,Venezuela,,
+San Ignacio de Velasco,Bolivia,93 °F,29 mph
+San José de Mayo,Uruguay,81 °F,8 mph
+Santa Cruz,Bolivia,90 °F,26 mph
+Santa Fe,Argentina,72 °F,13 mph
+Santarém,Brazil,95 °F,15 mph
+Santiago,Chile,70 °F,13 mph
+Santo Domingo,Ecuador,64 °F,18 mph
+Santos,Brazil,77 °F,10 mph
+São Félix do Xingu,Brazil,81 °F,3 mph
+São Paulo,Brazil,77 °F,10 mph
+Scarborough,Trinidad and Tobago,86 °F,12 mph
+Sincelejo,Colombia,99 °F,2 mph
+Stanley,Falkland Islands,57 °F,9 mph
+Sucre,Bolivia,,
+Tacuarembó,Uruguay,77 °F,8 mph
+Tandil,Argentina,80 °F,16 mph
+Trinidad,Uruguay,77 °F,8 mph
+Trujillo,Peru,86 °F,14 mph
+Tucumán,Argentina,88 °F,5 mph
+Valencia,Venezuela,86 °F,"?
+Not available"
+Valparaíso,Chile,70 °F,13 mph
+Villavicencio,Colombia,68 °F,9 mph
+Viña del Mar,Chile,70 °F,13 mph
+Vitória,Brazil,81 °F,6 mph

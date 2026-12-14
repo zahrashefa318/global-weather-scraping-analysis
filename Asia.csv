@@ -1,126 +1,126 @@
 City,Country,Temperature,Wind
-Abu Dhabi,United Arab Emirates,70 °F,5 mph
-Aden,Yemen,82 °F,12 mph
-Agra,India,58 °F,0 mph
-Ahmedgarh,India,55 °F,0 mph
-Almaty,Kazakhstan,21 °F,1 mph
-Amman,Jordan,48 °F,8 mph
-Anadyr,Russia,9 °F,16 mph
-Ankara,Turkey,32 °F,3 mph
-Aqtobe,Kazakhstan,-8 °F,3 mph
-Ashgabat,Turkmenistan,45 °F,5 mph
-Astana,Kazakhstan,-9 °F,1 mph
-Baghdad,Iraq,,
-Baku,Azerbaijan,43 °F,21 mph
-Balikpapan,Indonesia,82 °F,7 mph
-Bandar Seri Begawan,Brunei,82 °F,5 mph
-Bandung,Indonesia,84 °F,6 mph
+Abu Dhabi,United Arab Emirates,66 °F,1 mph
+Aden,Yemen,84 °F,8 mph
+Agra,India,56 °F,0 mph
+Ahmedgarh,India,50 °F,0 mph
+Almaty,Kazakhstan,21 °F,6 mph
+Amman,Jordan,46 °F,7 mph
+Anadyr,Russia,-25 °F,11 mph
+Ankara,Turkey,30 °F,6 mph
+Aqtobe,Kazakhstan,-6 °F,0 mph
+Ashgabat,Turkmenistan,39 °F,9 mph
+Astana,Kazakhstan,3 °F,8 mph
+Baghdad,Iraq,50 °F,9 mph
+Baku,Azerbaijan,46 °F,9 mph
+Balikpapan,Indonesia,80 °F,4 mph
+Bandar Seri Begawan,Brunei,82 °F,6 mph
+Bandung,Indonesia,79 °F,2 mph
 Bangkok,Thailand,82 °F,0 mph
-Beijing,China,37 °F,3 mph
-Beirut,Lebanon,57 °F,4 mph
-Bengaluru,India,64 °F,3 mph
-Bhubaneshwar,India,63 °F,0 mph
-Bishkek,Kyrgyzstan,26 °F,0 mph
-Chelyabinsk,Russia,12 °F,13 mph
-Chennai,India,75 °F,2 mph
-Chita,Russia,-22 °F,1 mph
-Chongqing,China,54 °F,1 mph
-Colombo,Sri Lanka,80 °F,4 mph
-Damascus,Syria,45 °F,3 mph
-Delhi,India,56 °F,0 mph
-Denpasar,Indonesia,84 °F,13 mph
-Dhaka,Bangladesh,66 °F,0 mph
-Dili,Timor-Leste,85 °F,4 mph
-Doha,Qatar,70 °F,0 mph
-Dubai,United Arab Emirates,70 °F,5 mph
-Dushanbe,Tajikistan,39 °F,3 mph
-Hanoi,Vietnam,75 °F,7 mph
-Ho Chi Minh,Vietnam,82 °F,5 mph
-Hong Kong,Hong Kong,79 °F,5 mph
-Hovd,Mongolia,-15 °F,2 mph
-Indore,India,56 °F,4 mph
-Irkutsk,Russia,-11 °F,2 mph
-Islamabad,Pakistan,52 °F,0 mph
-Istanbul,Turkey,41 °F,18 mph
-Jakarta,Indonesia,83 °F,7 mph
-Jayapura,Indonesia,79 °F,2 mph
-Jerusalem,Israel,48 °F,"?
-Not available"
-Kabul,Afghanistan,41 °F,0 mph
-Karachi,Pakistan,75 °F,6 mph
-Kathmandu,Nepal,45 °F,0 mph
-Khatanga,Russia,-9 °F,7 mph
-Kobe,Japan,66 °F,6 mph
-Kolkata,India,61 °F,0 mph
-Komsomolsk-on-Amur,Russia,-14 °F,0 mph
-Krasnoyarsk,Russia,-9 °F,7 mph
-Kuala Lumpur,Malaysia,79 °F,2 mph
-Kuwait City,Kuwait,66 °F,9 mph
-Kyoto,Japan,66 °F,6 mph
-Lahore,Pakistan,54 °F,2 mph
-Lhasa,China,45 °F,0 mph
-Ludhiana,India,55 °F,0 mph
-Madurai,India,76 °F,9 mph
-Magadan,Russia,3 °F,7 mph
-Makassar,Indonesia,84 °F,3 mph
-Makkah,Saudi Arabia,77 °F,3 mph
-Manado,Indonesia,84 °F,2 mph
-Manama,Bahrain,72 °F,2 mph
-Manila,Philippines,78 °F,2 mph
-Manokwari,Indonesia,89 °F,16 mph
-Medina,Saudi Arabia,70 °F,5 mph
-Mumbai,India,79 °F,3 mph
-Muscat,Oman,78 °F,9 mph
-Nagoya,Japan,55 °F,9 mph
-Naypyidaw,Myanmar,70 °F,0 mph
-New Delhi,India,56 °F,0 mph
-Nicosia,Cyprus,52 °F,0 mph
-Norilsk,Russia,-30 °F,9 mph
-Novosibirsk,Russia,-6 °F,7 mph
-Nusantara,Indonesia,84 °F,2 mph
-Omsk,Russia,-6 °F,4 mph
-Oral,Kazakhstan,-6 °F,6 mph
-Osaka,Japan,66 °F,6 mph
-Patna,India,57 °F,6 mph
-Perm,Russia,23 °F,17 mph
-Petropavlovsk-Kamchatsky,Russia,19 °F,6 mph
-Pevek,Russia,-1 °F,4 mph
-Phnom Penh,Cambodia,75 °F,0 mph
-Pontianak,Indonesia,76 °F,7 mph
-Port-aux-Francais,French Southern Territories,48 °F,58 mph
-Pune,India,63 °F,0 mph
-Pyongyang,North Korea,42 °F,2 mph
-Riyadh,Saudi Arabia,66 °F,5 mph
+Beijing,China,25 °F,4 mph
+Beirut,Lebanon,60 °F,4 mph
+Bengaluru,India,66 °F,3 mph
+Bhubaneshwar,India,71 °F,0 mph
+Bishkek,Kyrgyzstan,19 °F,2 mph
+Chelyabinsk,Russia,-11 °F,3 mph
+Chennai,India,77 °F,2 mph
+Chita,Russia,-24 °F,0 mph
+Chongqing,China,46 °F,10 mph
+Colombo,Sri Lanka,84 °F,2 mph
+Damascus,Syria,52 °F,13 mph
+Delhi,India,52 °F,7 mph
+Denpasar,Indonesia,82 °F,4 mph
+Dhaka,Bangladesh,65 °F,4 mph
+Dili,Timor-Leste,78 °F,2 mph
+Doha,Qatar,68 °F,2 mph
+Dubai,United Arab Emirates,72 °F,3 mph
+Dushanbe,Tajikistan,32 °F,0 mph
+Hanoi,Vietnam,70 °F,7 mph
+Ho Chi Minh,Vietnam,82 °F,9 mph
+Hong Kong,Hong Kong,70 °F,14 mph
+Hovd,Mongolia,-5 °F,0 mph
+Indore,India,61 °F,0 mph
+Irkutsk,Russia,4 °F,2 mph
+Islamabad,Pakistan,46 °F,9 mph
+Istanbul,Turkey,36 °F,2 mph
+Jakarta,Indonesia,79 °F,4 mph
+Jayapura,Indonesia,78 °F,2 mph
+Jerusalem,Israel,50 °F,4 mph
+Kabul,Afghanistan,36 °F,0 mph
+Karachi,Pakistan,61 °F,5 mph
+Kathmandu,Nepal,46 °F,5 mph
+Khatanga,Russia,-35 °F,4 mph
+Kobe,Japan,54 °F,3 mph
+Kolkata,India,72 °F,12 mph
+Komsomolsk-on-Amur,Russia,-29 °F,0 mph
+Krasnoyarsk,Russia,18 °F,0 mph
+Kuala Lumpur,Malaysia,77 °F,0 mph
+Kuwait City,Kuwait,61 °F,0 mph
+Kyoto,Japan,54 °F,3 mph
+Lahore,Pakistan,48 °F,0 mph
+Lhasa,China,38 °F,9 mph
+Ludhiana,India,50 °F,0 mph
+Madurai,India,78 °F,7 mph
+Magadan,Russia,-1 °F,7 mph
+Makassar,Indonesia,77 °F,3 mph
+Makkah,Saudi Arabia,79 °F,6 mph
+Manado,Indonesia,79 °F,3 mph
+Manama,Bahrain,66 °F,2 mph
+Manila,Philippines,75 °F,2 mph
+Manokwari,Indonesia,80 °F,7 mph
+Medina,Saudi Arabia,75 °F,16 mph
+Mumbai,India,80 °F,9 mph
+Muscat,Oman,75 °F,9 mph
+Nagoya,Japan,52 °F,9 mph
+Naypyidaw,Myanmar,61 °F,0 mph
+New Delhi,India,52 °F,7 mph
+Nicosia,Cyprus,55 °F,8 mph
+Norilsk,Russia,-22 °F,7 mph
+Novosibirsk,Russia,17 °F,4 mph
+Nusantara,Indonesia,79 °F,5 mph
+Omsk,Russia,-4 °F,2 mph
+Oral,Kazakhstan,7 °F,13 mph
+Osaka,Japan,54 °F,3 mph
+Patna,India,61 °F,7 mph
+Perm,Russia,3 °F,6 mph
+Petropavlovsk-Kamchatsky,Russia,-4 °F,10 mph
+Pevek,Russia,-30 °F,9 mph
+Phnom Penh,Cambodia,77 °F,1 mph
+Pontianak,Indonesia,76 °F,4 mph
+Port-aux-Francais,French Southern Territories,38 °F,49 mph
+Pune,India,62 °F,0 mph
+Pyongyang,North Korea,34 °F,2 mph
+Riyadh,Saudi Arabia,63 °F,6 mph
 Sana,Yemen,68 °F,11 mph
-Sapporo,Japan,31 °F,4 mph
-Seoul,South Korea,48 °F,3 mph
-Shanghai,China,75 °F,3 mph
-Shenzhen,China,79 °F,8 mph
-Singapore,Singapore,84 °F,1 mph
-Srednekolymsk,Russia,-14 °F,4 mph
-Sri Jayawardenepura Kotte,Sri Lanka,80 °F,4 mph
-Surabaya,Indonesia,83 °F,4 mph
+Sapporo,Japan,30 °F,16 mph
+Seoul,South Korea,43 °F,9 mph
+Shanghai,China,46 °F,13 mph
+Shenzhen,China,66 °F,8 mph
+Singapore,Singapore,82 °F,6 mph
+Srednekolymsk,Russia,-50 °F,2 mph
+Sri Jayawardenepura Kotte,Sri Lanka,84 °F,2 mph
+Surabaya,Indonesia,80 °F,0 mph
 Surat,India,64 °F,3 mph
-Suzhou,China,75 °F,3 mph
-Taipei,Taiwan,81 °F,1 mph
-Tashkent,Uzbekistan,33 °F,2 mph
-Tbilisi,Georgia,38 °F,9 mph
-Tehran,Iran,,
-Tel Aviv,Israel,55 °F,10 mph
-Thimphu,Bhutan,60 °F,0 mph
-Thiruvananthapuram,India,79 °F,3 mph
-Tiksi,Russia,-10 °F,25 mph
-Tokyo,Japan,55 °F,6 mph
-Ufa,Russia,7 °F,13 mph
-Ulaanbaatar,Mongolia,-26 °F,1 mph
-Ürümqi,China,14 °F,3 mph
-Varanasi,India,56 °F,7 mph
-Verkhoyansk,Russia,-16 °F,4 mph
-Vientiane,Laos,70 °F,2 mph
-Vladivostok,Russia,19 °F,25 mph
-Yakutsk,Russia,-26 °F,1 mph
-Yangon,Myanmar,73 °F,0 mph
-Yekaterinburg,Russia,19 °F,17 mph
-Yerevan,Armenia,21 °F,7 mph
-Yokohama,Japan,57 °F,13 mph
-Yuzhno-Sakhalinsk,Russia,18 °F,3 mph
+Suzhou,China,46 °F,13 mph
+Taipei,Taiwan,70 °F,5 mph
+Tashkent,Uzbekistan,28 °F,2 mph
+Tbilisi,Georgia,45 °F,0 mph
+Tehran,Iran,45 °F,9 mph
+Tel Aviv,Israel,55 °F,8 mph
+Thimphu,Bhutan,14 °F,4 mph
+Thiruvananthapuram,India,81 °F,1 mph
+Tiksi,Russia,-24 °F,11 mph
+Tokyo,Japan,46 °F,9 mph
+Ufa,Russia,3 °F,6 mph
+Ulaanbaatar,Mongolia,-26 °F,0 mph
+Ürümqi,China,9 °F,2 mph
+Varanasi,India,55 °F,7 mph
+Verkhoyansk,Russia,-53 °F,2 mph
+Vientiane,Laos,78 °F,"?
+Not available"
+Vladivostok,Russia,6 °F,20 mph
+Yakutsk,Russia,-44 °F,1 mph
+Yangon,Myanmar,73 °F,2 mph
+Yekaterinburg,Russia,-9 °F,1 mph
+Yerevan,Armenia,26 °F,2 mph
+Yokohama,Japan,48 °F,8 mph
+Yuzhno-Sakhalinsk,Russia,-4 °F,3 mph

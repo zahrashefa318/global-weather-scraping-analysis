@@ -65,9 +65,11 @@ continents_df["continent_name"]=continents_df["continent_name"].str.title()
 
 countries_data=load_data("countries")
 countries_df=pd.DataFrame(countries_data,columns=["country_id","country_name","continent_id"])
+countries_df=countries_df.sort_values(by="country_name",ascending=True).reset_index(drop=True)
 
 cities_data=load_data("cities")
 cities_df=pd.DataFrame(cities_data,columns=["city_id","city_name","country_id","continent_id"])
+cities_df=cities_df.sort_values(by="city_name",ascending=True).reset_index(drop=True)
 
 weathers_data=load_data("weathers")
 weathers_df=pd.DataFrame(weathers_data,columns=["weather_id","temperature","wind_speed","temperature_intensity","wind_speed_level","city_id"])

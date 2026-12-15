@@ -1,21 +1,28 @@
-# Global Weather Data Pipeline: Web Scraping, Data Analysis & SQLite
+# Global Weather Data Pipeline & Interactive Analytics Dashboard
 
-A Python-based data pipeline that collects weather data from approximately **50 pages** of [timeanddate.com/weather](https://www.timeanddate.com/weather/), saves the extracted records in CSV files, performs data cleaning and analysis using Pandas, and stores the processed information in related SQLite tables.
+An end-to-end Python project that collects weather data from approximately **50 pages** of [timeanddate.com/weather](https://www.timeanddate.com/weather/), cleans and transforms the data using Pandas, stores structured records in a relational SQLite database, and presents interactive weather insights through Streamlit and Plotly.
 
-## Project overview
+## Live Dashboard
 
-This project implements an extract, transform, and load (ETL) workflow:
+**[Global Weather Snapshot Explorer](https://global-weather-snapshot-explorer.streamlit.app/)**
+
+Deployed on Streamlit Community Cloud, the dashboard enables users to explore recorded weather conditions across continents, countries, and cities.
+
+## Project Overview
+
+This project implements a complete Extract, Transform, Load (ETL) and data visualization workflow:
 
 1. **Web scraping:** Collect weather information using Selenium.
-2. **CSV export:** Save the extracted information into separate regional and category-based CSV files.
-3. **Data cleaning:** Identify and handle missing values, duplicates, and inconsistent data.
-4. **Transformation and feature engineering:** Standardize measurements and generate new weather categories.
-5. **Data analysis:** Summarize and wrangle the processed dataset.
-6. **Relational database storage:** Organize the cleaned data into related SQLite tables with data-integrity constraints.
+2. **CSV export:** Save extracted records into CSV files.
+3. **Data cleaning:** Handle missing values, duplicates, and inconsistent geographical names.
+4. **Transformation and feature engineering:** Standardize measurements and generate weather categories.
+5. **Data analysis:** Summarize, aggregate, and wrangle the processed dataset.
+6. **Relational database storage:** Store cleaned records in related SQLite tables.
+7. **Interactive visualization:** Present weather insights through a Streamlit dashboard.
 
 **Data source:** https://www.timeanddate.com/weather/
 
-## Data pipeline
+## Data Pipeline
 
 ```text
 Weather website (~50 pages)
@@ -30,19 +37,24 @@ Weather website (~50 pages)
  Pandas data cleaning
            |
            v
- Transformation, feature engineering,
- summarization and data wrangling
+ Transformation and feature engineering
            |
            v
  SQLite relational database
            |
            v
- continents -> countries -> cities -> weathers
+ SQL queries and aggregation
+           |
+           v
+ Streamlit & Plotly dashboard
+           |
+           v
+ Streamlit Community Cloud
 ```
 
-## Web scraping and CSV exports
+## Web Scraping and CSV Exports
 
-The scraping process collects the following information from weather listings:
+The scraping process collects:
 
 - City
 - Country
@@ -50,47 +62,48 @@ The scraping process collects the following information from weather listings:
 - Wind speed (mph)
 - Source region or category
 
-Data is saved into seven CSV files:
+The regional data-processing pipeline uses six CSV datasets:
 
 ```text
 Africa.csv
 Asia.csv
 Australia.csv
-Capitals.csv
 Europe.csv
 North America.csv
 South America.csv
 ```
-![alt text](image.png)
 
-## Data cleaning and analysis
+![Web scraping and CSV exports](image.png)
 
-The CSV datasets are combined into a Pandas DataFrame and processed through these operations:
+## Data Cleaning and Analysis
 
-- **Data inspection:** Examine record counts, sample rows, data types, and missing values.
-- **Duplicate removal:** Remove duplicate weather records based on geographic fields.
-- **Missing-value handling:** Identify missing and placeholder values and handle incomplete measurements.
-- **Data standardization:** Normalize country and city names using reference data and fuzzy matching.
-- **Numeric transformation:** Convert temperature and wind-speed strings into numeric measurements.
-- **Feature engineering:** Create `Temperature_Intensity` and `Wind_Speed_Level` columns using measurement ranges.
-- **Summarization and wrangling:** Review data quality, select relevant fields, and prepare distinct entities for database loading.
+The CSV datasets are combined into a Pandas DataFrame and processed through the following operations:
 
-![alt text](image-1.png)
+- **Data inspection:** Examine record counts, data types, missing values, and duplicates.
+- **Missing-value handling:** Identify placeholders and preserve unavailable weather measurements.
+- **Geographical standardization:** Normalize country and city names using reference databases, country codes, alternative names, manual aliases, and fuzzy matching.
+- **Data validation:** Validate weather measurement formats using regular expressions.
+- **Numeric transformation:** Convert temperature and wind-speed strings into numerical values.
+- **Feature engineering:** Generate `Temperature_Intensity` and `Wind_Speed_Level` categories using custom measurement ranges.
+- **Completeness-based deduplication:** Prioritize records with more complete weather measurements.
+- **Post-cleaning validation:** Check remaining missing values, duplicate geographical identities, and unrecognized country names.
 
-## Relational database design
+![Data cleaning and analysis](image-1.png)
 
-The processed records are organized in four related SQLite tables:
+## Relational Database Design
+
+The processed records are organized into four related SQLite tables:
 
 | Table | Description | Key columns |
 | --- | --- | --- |
-| `continents` | Stores continent records | `continent_id`, `continent_name` |
-| `countries` | Stores countries and their continent relationships | `country_id`, `country_name`, `continent_id` |
-| `cities` | Stores cities and their geographic relationships | `city_id`, `city_name`, `country_id` |
-| `weathers` | Stores weather measurements and engineered categories | `weather_id`, `city_id`, `temperature`, `wind_speed`, `temperature_intensity`, `wind_speed_level` |
+| `continents` | Continent records | `continent_id`, `continent_name` |
+| `countries` | Countries and continent relationships | `country_id`, `country_name`, `continent_id` |
+| `cities` | Cities and geographical relationships | `city_id`, `city_name`, `country_id`, `continent_id` |
+| `weathers` | Weather measurements and engineered categories | `weather_id`, `city_id`, `temperature`, `wind_speed`, `temperature_intensity`, `wind_speed_level` |
 
-### Data integrity
+### Data Integrity
 
-SQLite tables use primary keys, foreign keys, unique constraints, and required-field constraints to maintain relationships and prevent unwanted duplicate records.
+Primary keys, foreign keys, unique constraints, and required-field constraints maintain database relationships and data integrity.
 
 Foreign key enforcement is enabled through:
 
@@ -98,28 +111,56 @@ Foreign key enforcement is enabled through:
 PRAGMA foreign_keys = ON;
 ```
 
-Geographic names are mapped to their corresponding database IDs when records are prepared for insertion into related tables.
+Composite-key mapping combines city names, country IDs, and continent IDs to correctly associate weather records with geographical locations, including cities that share identical names across different countries.
 
-![alt text](image-2.png)
+![Relational database design](image-2.png)
 
-## Technologies used
+## Interactive Dashboard — Global Weather Snapshot Explorer
 
-- **Python** — data pipeline development
-- **Selenium** — browser automation and web scraping
-- **Pandas** — cleaning, transformation, analysis, and DataFrame operations
-- **SQLite / `sqlite3`** — relational database management
-- **thefuzz** — fuzzy text matching
-- **pycountry** — country reference data
-- **geonamescache** — geographic reference data
-- **CSV** — exported scraped datasets
+The dashboard retrieves data directly from the SQLite database and provides interactive geographical weather analysis using SQL, Streamlit, and Plotly.
 
-## Setup and execution
+### Dashboard Features
+
+- **Global overview:** Compare average temperature and wind speed across six continents.
+- **Hierarchical exploration:** Navigate through continents, countries, and cities using interactive dropdowns.
+- **Dynamic weather filtering:** Explore warm, cold, moderate, and windy locations within selected geographical regions.
+- **Interactive bar charts:** Compare weather conditions among continents, countries within a continent, and cities within a country.
+- **Color-coded donut chart:** Visualize continental temperature levels using continent labels and a temperature-category legend.
+- **City-level insights:** Explore individual temperature and wind-speed measurements.
+- **Weather classification criteria:** Provide descriptive guidance for interpreting weather categories.
+
+![Global Weather Snapshot Explorer Dashboard](image-3.png)
+
+### Data Scope and Limitations
+
+The dashboard represents a **weather snapshot collected during a scraping session**, not live weather information or historical climate trends.
+
+Regional averages are based on available measurements from recorded cities. Weather classifications use custom analytical criteria, and missing measurements are preserved rather than artificially generated.
+
+## Technologies Used
+
+| Technology | Purpose |
+| --- | --- |
+| Python | Application and data pipeline development |
+| Selenium | Browser automation and web scraping |
+| Pandas | Data cleaning, transformation, and analysis |
+| SQLite / `sqlite3` | Relational database management |
+| SQL | Data retrieval, joins, aggregation, and filtering |
+| Streamlit | Interactive dashboard development |
+| Plotly | Interactive data visualization |
+| thefuzz | Fuzzy text matching |
+| pycountry | Country reference data and ISO codes |
+| geonamescache | Geographical reference data |
+| Regular expressions | Weather measurement validation |
+| Streamlit Community Cloud | Application deployment |
+
+## Setup and Execution
 
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
-cd <repository-folder>
+git clone https://github.com/zahrashefa318/global-weather-scraping-analysis
+cd  global-weather-scraping-analysis
 ```
 
 ### 2. Create a virtual environment
@@ -144,25 +185,40 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-### 4. Execute the pipeline
-
-Run the web scraping script to generate the CSV files, followed by the data-cleaning and database-loading scripts. The known processing script names are:
+### 4. Execute the data pipeline
 
 ```bash
+python weather_scraper.py
 python data_cleaning.py
 python sql_quries.py
 ```
 
-The database-loading script uses the cleaned data to populate the SQLite tables.
+The pipeline collects, cleans, transforms, and loads weather records into the SQLite database.
 
-## Project outputs
+### 5. Run the dashboard locally
 
-- Seven CSV datasets containing scraped weather records
-- Cleaned and transformed Pandas weather dataset
-- Temperature-intensity and wind-speed-level categories
-- SQLite database (`world_weather_db`) with related geographic and weather tables
+```bash
+streamlit run app.py
+```
 
+The application reads the populated `world_weather.db` database.
 
-## Project purpose
+### 6. Access the deployed dashboard
 
-This project demonstrates practical skills in **web scraping, ETL pipelines, data cleaning, data transformation, feature engineering, data summarization, data wrangling, relational database design, and SQL data integrity**.
+[Launch Global Weather Snapshot Explorer](https://global-weather-snapshot-explorer.streamlit.app/)
+
+## Project Outputs
+
+- Regional CSV datasets containing scraped weather records.
+- Cleaned and transformed weather dataset.
+- Engineered temperature and wind-speed categories.
+- Relational SQLite database (`world_weather.db`).
+- SQL-based geographical weather summaries.
+- Interactive weather analytics dashboard.
+- Publicly deployed Streamlit application.
+
+## Project Purpose
+
+This project demonstrates practical skills in **web scraping, ETL pipeline development, data quality management, feature engineering, relational database design, SQL analysis, interactive data visualization, and cloud deployment**.
+
+It showcases the complete data lifecycle, transforming raw web data into structured, accessible, and interactive analytical insights.

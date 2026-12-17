@@ -1,69 +1,69 @@
 City,Country,Temperature,Wind
-Abidjan,Cote d'Ivoire (Ivory Coast),86 °F,7 mph
+Abidjan,Cote d'Ivoire (Ivory Coast),84 °F,8 mph
 Abuja,Nigeria,,
-Accra,Ghana,86 °F,10 mph
-Addis Ababa,Ethiopia,63 °F,12 mph
-Algiers,Algeria,75 °F,0 mph
-Antananarivo,Madagascar,68 °F,9 mph
-Asmara,Eritrea,84 °F,5 mph
-Bamako,Mali,97 °F,7 mph
-Bangui,Central African Republic,81 °F,15 mph
-Banjul,Gambia,91 °F,7 mph
-Bissau,Guinea-Bissau,90 °F,7 mph
-Brazzaville,Congo,79 °F,6 mph
-Bujumbura,Burundi,72 °F,0 mph
-Cairo,Egypt,70 °F,10 mph
-Cape Town,South Africa,66 °F,22 mph
-Casablanca,Morocco,68 °F,3 mph
+Accra,Ghana,82 °F,6 mph
+Addis Ababa,Ethiopia,54 °F,9 mph
+Algiers,Algeria,59 °F,0 mph
+Antananarivo,Madagascar,66 °F,5 mph
+Asmara,Eritrea,77 °F,0 mph
+Bamako,Mali,68 °F,5 mph
+Bangui,Central African Republic,68 °F,1 mph
+Banjul,Gambia,77 °F,8 mph
+Bissau,Guinea-Bissau,72 °F,6 mph
+Brazzaville,Congo,73 °F,3 mph
+Bujumbura,Burundi,68 °F,2 mph
+Cairo,Egypt,59 °F,2 mph
+Cape Town,South Africa,57 °F,7 mph
+Casablanca,Morocco,57 °F,5 mph
 Ciudad de la Paz,Equatorial Guinea,,
-Conakry,Guinea,86 °F,7 mph
-Dakar,Senegal,86 °F,7 mph
-Dar es Salaam,Tanzania,82 °F,6 mph
-Djibouti,Djibouti,82 °F,10 mph
-Dodoma,Tanzania,81 °F,14 mph
-El Aaiún,Western Sahara,79 °F,21 mph
-Freetown,Sierra Leone,86 °F,12 mph
-Gaborone,Botswana,94 °F,36 mph
-Gitega,Burundi,72 °F,0 mph
-Harare,Zimbabwe,66 °F,13 mph
-Jamestown,Saint Helena,77 °F,16 mph
-Johannesburg,South Africa,78 °F,27 mph
-Juba,South Sudan,82 °F,6 mph
-Kampala,Uganda,75 °F,0 mph
-Khartoum,Sudan,84 °F,7 mph
-Kigali,Rwanda,68 °F,5 mph
-Kinshasa,Congo Dem. Rep.,79 °F,6 mph
-Lagos,Nigeria,90 °F,8 mph
-Libreville,Gabon,84 °F,6 mph
-Lilongwe,Malawi,82 °F,12 mph
-Lomé,Togo,86 °F,7 mph
-Luanda,Angola,77 °F,13 mph
-Lubumbashi,Congo Dem. Rep.,99 °F,8 mph
-Lusaka,Zambia,99 °F,8 mph
-Malabo,Equatorial Guinea,84 °F,6 mph
-Maputo,Mozambique,86 °F,15 mph
-Marion Island (Prince Edward Islands),South Africa,67 °F,27 mph
-Maseru,Lesotho,81 °F,10 mph
-Mbabane,Eswatini,86 °F,0 mph
-Mogadishu,Somalia,90 °F,2 mph
-Monrovia,Liberia,86 °F,5 mph
-Moroni,Comoros,82 °F,5 mph
-N'Djamena,Chad,95 °F,6 mph
-Nairobi,Kenya,68 °F,10 mph
-Niamey,Niger,93 °F,9 mph
-Nouakchott,Mauritania,102 °F,5 mph
-Ouagadougou,Burkina Faso,95 °F,7 mph
-Port Louis,Mauritius,73 °F,22 mph
-Porto Novo,Benin,86 °F,10 mph
-Praia,Cabo Verde,91 °F,25 mph
-Pretoria,South Africa,75 °F,10 mph
-Rabat,Morocco,66 °F,0 mph
-Saint-Denis,Réunion (French),77 °F,10 mph
-São Tomé,Sao Tome and Principe,88 °F,7 mph
-Timbuktu,Mali,93 °F,9 mph
-Tripoli,Libya,?,22 mph
-Tunis,Tunisia,70 °F,6 mph
-Victoria,Seychelles,81 °F,2 mph
-Windhoek,Namibia,90 °F,9 mph
-Yamoussoukro,Cote d'Ivoire (Ivory Coast),86 °F,7 mph
-Yaoundé,Cameroon,81 °F,3 mph
+Conakry,Guinea,79 °F,7 mph
+Dakar,Senegal,73 °F,18 mph
+Dar es Salaam,Tanzania,77 °F,5 mph
+Djibouti,Djibouti,79 °F,7 mph
+Dodoma,Tanzania,72 °F,0 mph
+El Aaiún,Western Sahara,66 °F,10 mph
+Freetown,Sierra Leone,79 °F,7 mph
+Gaborone,Botswana,72 °F,16 mph
+Gitega,Burundi,68 °F,3 mph
+Harare,Zimbabwe,67 °F,13 mph
+Jamestown,Saint Helena,85 °F,7 mph
+Johannesburg,South Africa,59 °F,18 mph
+Juba,South Sudan,84 °F,5 mph
+Kampala,Uganda,73 °F,5 mph
+Khartoum,Sudan,54 °F,3 mph
+Kigali,Rwanda,68 °F,3 mph
+Kinshasa,Congo Dem. Rep.,73 °F,3 mph
+Lagos,Nigeria,81 °F,7 mph
+Libreville,Gabon,84 °F,10 mph
+Lilongwe,Malawi,66 °F,13 mph
+Lomé,Togo,82 °F,6 mph
+Luanda,Angola,79 °F,5 mph
+Lubumbashi,Congo Dem. Rep.,73 °F,9 mph
+Lusaka,Zambia,73 °F,0 mph
+Malabo,Equatorial Guinea,81 °F,6 mph
+Maputo,Mozambique,70 °F,12 mph
+Marion Island (Prince Edward Islands),South Africa,49 °F,11 mph
+Maseru,Lesotho,61 °F,11 mph
+Mbabane,Eswatini,70 °F,12 mph
+Mogadishu,Somalia,44 °F,0 mph
+Monrovia,Liberia,73 °F,0 mph
+Moroni,Comoros,81 °F,6 mph
+N'Djamena,Chad,70 °F,10 mph
+Nairobi,Kenya,64 °F,6 mph
+Niamey,Niger,72 °F,7 mph
+Nouakchott,Mauritania,75 °F,2 mph
+Ouagadougou,Burkina Faso,73 °F,8 mph
+Port Louis,Mauritius,72 °F,9 mph
+Porto Novo,Benin,84 °F,2 mph
+Praia,Cabo Verde,73 °F,13 mph
+Pretoria,South Africa,59 °F,13 mph
+Rabat,Morocco,46 °F,2 mph
+Saint-Denis,Réunion (French),75 °F,5 mph
+São Tomé,Sao Tome and Principe,82 °F,3 mph
+Timbuktu,Mali,83 °F,13 mph
+Tripoli,Libya,63 °F,17 mph
+Tunis,Tunisia,59 °F,6 mph
+Victoria,Seychelles,82 °F,2 mph
+Windhoek,Namibia,74 °F,16 mph
+Yamoussoukro,Cote d'Ivoire (Ivory Coast),84 °F,8 mph
+Yaoundé,Cameroon,75 °F,5 mph

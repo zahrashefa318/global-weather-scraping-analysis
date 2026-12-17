@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# VS Code settings
+.vscode/
+
+# Temporary SQLite files
+*.db-journal
+*.db-wal
+*.db-shm
